@@ -6,7 +6,7 @@ export default function ProjectsSection() {
       description: "A comprehensive GitHub analytics platform featuring real-time data snapshots, interactive Recharts visualizations, a contribution activity heatmap, date range filters, and dynamic SVG README badges.",
       techStack: ["React", "Next.js", "Tailwind CSS", "GitHub API", "OAuth"],
       linkText: "Explore Live Demo ->",
-      linkUrl: "https://lokesh-portfolio-green.vercel.app",
+      linkUrl: "https://devpulse-phi-six.vercel.app",
     },
     {
       title: "Modular Command Engine",

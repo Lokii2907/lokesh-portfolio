@@ -1,6 +1,14 @@
 export default function ProjectsSection() {
   const projects = [
     {
+      title: "DevPulse",
+      category: "Full-Stack Analytics & Platform",
+      description: "A comprehensive GitHub analytics platform featuring real-time data snapshots, interactive Recharts visualizations, a contribution activity heatmap, date range filters, and dynamic SVG README badges.",
+      techStack: ["React", "Next.js", "Tailwind CSS", "GitHub API", "OAuth"],
+      linkText: "Explore Live Demo ->",
+      linkUrl: "https://lokesh-portfolio-green.vercel.app",
+    },
+    {
       title: "Modular Command Engine",
       category: "Systems Design & Patterns",
       description: "An architectural implementation showcasing the Command Design Pattern to decouple complex business logic from UI execution layers, improving code maintainability and scalability.",

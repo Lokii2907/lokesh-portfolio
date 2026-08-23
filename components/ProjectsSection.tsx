@@ -76,12 +76,20 @@ export default function ProjectsSection() {
               </div>
 
               {/* Action Link */}
-              <a
-                href="#"
-                className="text-sm font-mono text-quantum-cyan hover:underline inline-flex items-center gap-1"
-              >
-                {project.linkText}
-              </a>
+              {project.linkUrl ? (
+                <a
+                  href={project.linkUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm font-mono text-quantum-cyan hover:underline inline-flex items-center gap-1"
+                >
+                  {project.linkText}
+                </a>
+              ) : (
+                <span className="text-sm font-mono text-gray-500 inline-flex items-center gap-1">
+                  {project.linkText}
+                </span>
+              )}
             </div>
           </div>
         ))}
